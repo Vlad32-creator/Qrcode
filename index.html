@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="style.css">
+    <title>Document</title>
+</head>
+
+<body>
+    <div id="wrapper">
+        <h1>Create your own QRcode</h1>
+        <div>
+            <input id="input" type="text" placeholder="Enter your data convert in to QR">
+            <button id="btn">Create</button>
+            <button id="DownloadBtn">Download</button>
+            <div id="format">
+                <label for="" >
+                    <input id="png" type="radio" name="download" checked>
+                    png
+                </label>
+                <label for="" >
+                    <input id="jpeg"  type="radio" name="download" >
+                    jpeg
+                </label>
+                <label for="">
+                    <input id="svg" type="radio"name="download">
+                    svg
+                </label>
+            </div>
+        </div>
+
+        <div id="canvas"></div>
+
+    </div>
+</body>
+
+<script src="https://cdnjs.cloudflare.com/ajax/libs/qrcode-generator/1.4.4/qrcode.min.js"></script>
+<script src="main.js"></script>
+
+</html>
